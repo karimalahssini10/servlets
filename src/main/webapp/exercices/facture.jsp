@@ -19,6 +19,6 @@
   <p>Prix d'un article : <%= prix %> DH</p>
   <p>Quantité achetée : <%= quantite %></p>
   <p>Montant total des articles : <%= totalArticles %> DH</p>
-  <p>Total à payer (livraison comprise) : <%= totalPayer %> DH</p>
+  <p>Total à payer: <%= totalPayer %> DH</p>
 </body>
 </html>
