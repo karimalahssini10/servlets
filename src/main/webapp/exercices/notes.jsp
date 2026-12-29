@@ -1,3 +1,4 @@
+
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
 <html>
@@ -6,32 +7,30 @@
   <title>Facture</title>
 </head>
 <body>
-  <h3>Resultats  des étudiants</h3>
+  <h3>Resultats des étudiants</h3>
 <%
       int[] notes = {15,8,12,18,6};
       int admis=0;
 %>
 <ul>
   <%
-  for(int i=0;i<notes.lenght;i++)
+  for(int i=0;i<notes.length;i++)
   {
     int note = notes[i];
   %>
-  <li>NOtes:
+  <li>Notes:
     <%=
       note
     %>,
     <%
     if(note>=10)
     {
-      system.out.print("Admis");
+      out.print("Admis");
       admis++;
-
     }
     else
     {
-      system.out.print("Non  Admis")
-
+      out.print("Non Admis");
     }
     %>
   </li>
@@ -41,8 +40,7 @@
 </ul>
 <h3>
   Liste des étudiants admis :
-  <%= admis
-  %>
+  <%= admis %>
 </h3>
 </body>
 </html>
